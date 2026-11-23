@@ -1,2 +1,0 @@
-# coryboudreau-website
-Personal website
